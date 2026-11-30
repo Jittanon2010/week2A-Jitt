@@ -110,3 +110,15 @@ def MoveSteps():
     agent.move(LEFT, 4)
     agent.move(FORWARD, 3)   
 player.on_chat("move", MoveSteps)
+
+def MoveSteps():
+    agent.move(FORWARD, 4)
+    agent.move(LEFT, 4)
+    agent.move(FORWARD, 3)   
+player.on_chat("move", MoveSteps)
+
+def MoveSteps1():
+    agent.move(UP, 3)
+    agent.move(FORWARD, 7)
+    agent.move(DOWN, 3)
+player.on_chat("move1", MoveSteps1)
