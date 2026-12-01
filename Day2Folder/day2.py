@@ -13,7 +13,10 @@ for count in range(50):
 
 My_name = ADAM
 
-
+for letter in ("ADAM"):
+    print("Give me a " + letter + "!")
+          
+      
 
 
 
