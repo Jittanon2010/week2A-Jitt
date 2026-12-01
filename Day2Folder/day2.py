@@ -14,7 +14,6 @@ for count in range(50):
 My_name = "ADAM"
 
 for letter in My_name:
-    ("ADAM"):
     print("Give me a " + letter + "!")
 
 print("who is the best!")
