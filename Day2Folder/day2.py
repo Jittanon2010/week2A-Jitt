@@ -11,13 +11,9 @@ for count in range(50):
 ########################################################################
 # Task 2:
 
-my_name = ADAM
+My_name = ADAM
 
-for count in range(3):
-    print("A")
-    print("D")
-    print("A")
-    print("M")
+
 
 
 
