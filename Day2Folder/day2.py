@@ -16,7 +16,9 @@ My_name = ADAM
 for letter in ("ADAM"):
     print("Give me a " + letter + "!")
 
-print("who is the best")          
+print("who is the best!")
+print(name)
+          
       
 
 
