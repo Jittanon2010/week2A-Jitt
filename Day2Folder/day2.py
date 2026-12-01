@@ -13,6 +13,13 @@ for count in range(50):
 
 my_name = ADAM
 
+for count in range(3):
+    print("A")
+    print("D")
+    print("A")
+    print("M")
+
+
 
 ########################################################################
 # Task 3:
