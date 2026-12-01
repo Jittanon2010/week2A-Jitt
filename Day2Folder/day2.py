@@ -11,9 +11,10 @@ for count in range(50):
 ########################################################################
 # Task 2:
 
-My_name = ADAM
+My_name = "ADAM"
 
-for letter in ("ADAM"):
+for letter in My_name:
+    ("ADAM"):
     print("Give me a " + letter + "!")
 
 print("who is the best!")
