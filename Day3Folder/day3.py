@@ -47,11 +47,15 @@ print("hello from day3")
 ########################################################################
 # Task 6:
 
-X = 5 #assign value
-print( X == 64 ) # compare value
+# X = 5 #assign value
+# print( X == 64 ) # compare value
 
 Secret = "Bro"
-answer = input("What is the ")
+answer = input("What is the word? ")
+if (answer == Secret):
+    print("Ok")
+else:
+    print("Get out")
 
 ########################################################################
 # Task 7:
