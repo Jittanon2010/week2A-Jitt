@@ -39,7 +39,7 @@ print("hello from day3")
 # Task 5:
 
 Name = input("What is your name?")
-
+number1 = input()
 
 ########################################################################
 # Task 6:
