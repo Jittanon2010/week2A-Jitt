@@ -29,8 +29,8 @@ print("hello from day3")
 ########################################################################
 # Task 4:
 
-number1 = input("Give me a number?")
-number2 = input("Give me a number?")
+number1 = input("Give me a number? ")
+number2 = input("Give me a number? ")
 answer = int(number1) + int(number2)
 print("the addition of these numbers is " + str(answer) )
 
