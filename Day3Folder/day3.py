@@ -30,7 +30,8 @@ print(Title, Name + Command)
 # Task 4:
 
 number1 = input("Give me a number?")
-number 2
+number2 = input("Give me a number?")
+
 
 
 ########################################################################
