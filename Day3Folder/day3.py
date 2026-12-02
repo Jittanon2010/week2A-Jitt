@@ -16,9 +16,9 @@ for i in range(3, 37, 3):
 
 Name = input("Jitt")
 Title = input("King")
-Command = input("peasants need to work harder")
+Command = input("peasants to work harder")
 
-print( Title + Name + "command the")
+print( Title + Name + "command the" + Command)
 
 
 ########################################################################
