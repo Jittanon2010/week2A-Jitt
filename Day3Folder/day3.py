@@ -15,7 +15,7 @@ for i in range(3, 37, 3):
 # Task 2:
 
 Name = input("Jitt")
-Title = input("What is your title")
+Title = input("King")
 Command = input("What is your command")
 
 
