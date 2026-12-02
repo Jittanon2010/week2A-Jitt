@@ -12,13 +12,13 @@ for i in range(3, 37, 3):
 
 
 ########################################################################
-# Task 2:
+# Task 2:Jit
 
 Name = input("what is your name?")
 Title = input("what is your title?")
 Command = input("what is your command")
 
-print(Title, Name + "commands the peasants to" + "work faster")
+print(Title, Name + "commands the peasants to" + Command)
 
 
 ########################################################################
