@@ -16,7 +16,7 @@ for i in range(3, 37, 3):
 
 myName = input("Jitt")
 myTitle = input("King")
-myCommand = input("")
+myCommand = input("The peasants need to make more food")
 
 ########################################################################
 # Task 3:
