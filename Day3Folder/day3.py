@@ -39,7 +39,8 @@ print("hello from day3")
 # Task 5:
 
 Name = input("What is your name?")
-number1 = input()
+number1 = input("Total number of pens is...")
+
 
 ########################################################################
 # Task 6:
