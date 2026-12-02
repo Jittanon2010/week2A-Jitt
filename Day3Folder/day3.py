@@ -29,7 +29,8 @@ print(Title, Name + Command)
 ########################################################################
 # Task 4:
 
-number = input("Give me a number?")
+number1 = input("Give me a number?")
+number 2
 
 
 ########################################################################
