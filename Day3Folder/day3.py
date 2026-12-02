@@ -38,11 +38,11 @@ print("hello from day3")
 ########################################################################
 # Task 5:
 
-Name = input("What is your name?")
-number1 = input("Total number of pens is")
-number2 = 0.8
-answer = int(number1) * number2
-print(Name + " please pay " , answer)
+# Name = input("What is your name?")
+# number1 = input("Total number of pens is")
+# number2 = 0.8
+# answer = int(number1) * number2
+# print(Name + " please pay " , answer)
 
 ########################################################################
 # Task 6:
