@@ -50,6 +50,7 @@ print("hello from day3")
 X = 5 #assign value
 print( X == 64 ) # compare value
 
+Secret = "Bro"
 
 
 ########################################################################
