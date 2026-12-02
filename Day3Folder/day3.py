@@ -14,11 +14,11 @@ for i in range(3, 37, 3):
 ########################################################################
 # Task 2:
 
-Name = input("what is your name?")
-Title = input("what is your title?")
-Command = input("what is your command?")
+# Name = input("what is your name?")
+# Title = input("what is your title?")
+# Command = input("what is your command?")
 
-print(Title, Name + Command)
+# print(Title, Name + Command)
 
 
 ########################################################################
