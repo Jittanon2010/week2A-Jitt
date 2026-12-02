@@ -15,8 +15,8 @@ for i in range(3, 37, 3):
 # Task 2:
 
 Name = input("Jitt")
-Title = input("King")
-Command = input("peasants to work harder")
+Title = input("")
+Command = input("")
 
 print(Title, + Name + "command the" + Command)
 
