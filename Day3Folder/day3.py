@@ -17,6 +17,7 @@ for i in range(3, 37, 3):
 name = input("What is your name")
 title = input("What is your title")
 command = input("What is your command")
+myName
 
 ########################################################################
 # Task 3:
