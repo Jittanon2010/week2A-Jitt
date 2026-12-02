@@ -39,8 +39,8 @@ print("hello from day3")
 # Task 5:
 
 Name = input("What is your name?")
-number1 = input("Total number of pens is...")
-number2 = input("Cost of pens is...")
+number1 = input("Total number of pens is")
+number2 = input("Cost of pens is")
 answer = int(number1) * int(number2)
 print("Name" + " please pay " + "answer")
 
