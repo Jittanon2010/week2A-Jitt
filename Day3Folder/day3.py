@@ -41,7 +41,7 @@ print("hello from day3")
 Name = input("What is your name?")
 number1 = input("Total number of pens is...")
 number2 = input("Cost of pens is...")
-#answer("int")
+answer = int(number1)
 
 ########################################################################
 # Task 6:
