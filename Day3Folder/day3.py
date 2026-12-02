@@ -51,7 +51,7 @@ X = 5 #assign value
 print( X == 64 ) # compare value
 
 Secret = "Bro"
-
+answer = input()
 
 ########################################################################
 # Task 7:
