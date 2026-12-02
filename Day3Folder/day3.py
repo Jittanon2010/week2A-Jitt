@@ -12,7 +12,7 @@ for i in range(3, 37, 3):
 
 
 ########################################################################
-# Task 2:Jit
+# Task 2:
 
 Name = input("what is your name?")
 Title = input("what is your title?")
