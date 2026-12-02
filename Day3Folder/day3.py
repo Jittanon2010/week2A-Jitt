@@ -16,7 +16,7 @@ for i in range(3, 37, 3):
 
 name = input("What is your name")
 title = input("What is your title")
-myCommand = input("The peasants need to make more food")
+command = input("The peasants need to make more food")
 
 ########################################################################
 # Task 3:
