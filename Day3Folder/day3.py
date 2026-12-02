@@ -18,7 +18,7 @@ Name = input("Jitt")
 Title = input("King")
 Command = input("These peasants need to work harder")
 
-print
+print( Title + Name + "")
 
 
 ########################################################################
