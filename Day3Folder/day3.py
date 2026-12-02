@@ -4,7 +4,7 @@ print("hello from day3")
 
 ########################################################################
 # Task 1:
-for count in range(3, 37, 3):
+for i in range(3, 37, 3):
     print (counter, "x", number, "=", i)
 
 
