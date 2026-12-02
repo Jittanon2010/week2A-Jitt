@@ -16,7 +16,6 @@ for i in range(3, 37, 3):
 
 myName = ("Jitt")
 
-Sentence = input(King, myName)
 
 myCommand = input("The peasants need to make more food")
 
