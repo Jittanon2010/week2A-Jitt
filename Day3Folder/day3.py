@@ -31,7 +31,9 @@ print(Title, Name + Command)
 
 number1 = input("Give me a number?")
 number2 = input("Give me a number?")
-answer = int(number1)
+answer = int(number1) + int(number2)
+
+
 
 
 ########################################################################
