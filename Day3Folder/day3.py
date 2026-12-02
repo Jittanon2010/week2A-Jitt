@@ -14,7 +14,8 @@ for i in range(3, 37, 3):
 ########################################################################
 # Task 2:
 
-myName = 
+myName = ("Jitt")
+S
 
 myCommand = input("The peasants need to make more food")
 
