@@ -18,7 +18,7 @@ Name = input("what is your name?")
 Title = input("what is your title?")
 Command = input("what is your command")
 
-print( title, )
+print( Title)
 
 
 ########################################################################
