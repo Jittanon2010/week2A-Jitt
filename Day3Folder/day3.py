@@ -18,7 +18,7 @@ Name = input("Jitt")
 Title = input("King")
 Command = input("peasants to work harder")
 
-print( Title + Name + "command the" + Command)
+print(Title + Name + "command the" + Command)
 
 
 ########################################################################
